@@ -1,5 +1,5 @@
 # About Me:
-My focus is computational and molecular oncology: how tumours change, and how reliably we can read those changes from molecular and clinical data. <br>I'm a research intern in an oncology and molecular theragnostics lab under Dr. Banashree Bondhopadhyay, with interests in cancer genomics, survival modelling, oncology data harmonisation and evolutionary biomathematics. <br>I work with Python, SQL and MATLAB.<br>I have published Elsevier book chapters and manuscripts under review.
+My focus is computational and molecular oncology: how tumours change and how reliably we can read those changes from molecular and clinical data. <br>I'm a research intern in an oncology and molecular theragnostics lab under Dr. Banashree Bondhopadhyay, with interests in cancer genomics, survival modelling, oncology data harmonisation and evolutionary biomathematics. <br>I work with Python, SQL and MATLAB.<br>I have published Elsevier book chapters and manuscripts under review.
 
 
 ## Socials:
